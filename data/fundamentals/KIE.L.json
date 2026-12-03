@@ -1,6 +1,6 @@
 {
  "ticker": "KIE.L",
- "fetched_at": "2026-10-10T15:01:12+00:00",
+ "fetched_at": "2026-12-03T02:06:24+00:00",
  "region": "Europa",
  "statement_currency": "GBP",
  "info": {
@@ -11,31 +11,38 @@
   "country": "United Kingdom",
   "currency": "GBp",
   "financialCurrency": "GBP",
-  "marketCap": 1263293440,
-  "sharesOutstanding": 425637993,
-  "floatShares": 408072360,
-  "heldPercentInsiders": 0.0717,
-  "heldPercentInstitutions": 0.83104,
+  "marketCap": 1313566336,
+  "sharesOutstanding": 423457880,
+  "floatShares": 409847969,
+  "heldPercentInsiders": 0.0642,
+  "heldPercentInstitutions": 0.49723,
   "shortPercentOfFloat": null,
-  "averageVolume": 1458506,
+  "averageVolume": 1459597,
   "quoteType": "EQUITY",
   "exchange": "LSE",
   "fullTimeEmployees": 10000,
   "website": "https://www.kier.co.uk",
   "longBusinessSummary": "Kier Group plc primarily engages in the construction business in the United Kingdom and internationally. The company operates through four segments: Infrastructure, Construction, Property, and Corporate. It constructs power stations, roads, bridges, railways, and tunnels; and buildings for private, education, health, and public sector. It also provides maintenance services for the UK road, rail, and utilities infrastructure, as well as reactive repairs; water and network services; and mechanical and electrical engineering and fabric maintenance services. In addition, the company invests in and develops property schemes and sites. Kier Group plc was incorporated in 1992 and is based in Salford, the United Kingdom.",
-  "targetMeanPrice": 349.25,
-  "targetLowPrice": 277.0,
+  "targetMeanPrice": 382.286,
+  "targetLowPrice": 330.0,
   "targetHighPrice": 485.0,
-  "numberOfAnalystOpinions": 8,
-  "recommendationKey": "buy",
-  "recommendationMean": 1.75,
-  "forwardPE": 11.103628,
-  "forwardEps": 0.2673,
-  "trailingEps": 0.13,
+  "numberOfAnalystOpinions": 7,
+  "recommendationKey": "none",
+  "recommendationMean": null,
+  "forwardPE": 11.682735,
+  "forwardEps": 0.26552,
+  "trailingEps": 0.14,
   "earningsGrowth": 0.055,
   "revenueGrowth": 0.112
  },
  "governance": {
+  "ceo": {
+   "name": "Mr. Stuart John Togwell FRICS",
+   "title": "CEO & Executive Director",
+   "age": 57,
+   "year_born": 1968,
+   "total_pay": 1402000
+  },
   "insider_6m": {
    "purchases": 0.0,
    "sales": null,
@@ -57,7 +64,6 @@
   "sga": "yahoo",
   "nii": "yahoo",
   "noninterest_expense": "yahoo",
-  "shares_diluted": "yahoo",
   "cfo": "yahoo",
   "capex": "yahoo",
   "total_assets": "yahoo",
@@ -82,27 +88,46 @@
  },
  "crosscheck": {
   "source": "ESEF GB",
-  "status": "non verificabile",
-  "items": {},
+  "fy_end": "2026-06-30",
+  "items": {
+   "total_assets": {
+    "yahoo": 3934100000.0,
+    "official": 3934100000.0,
+    "diff": 0.0
+   },
+   "equity": {
+    "yahoo": 511400000.0,
+    "official": 511400000.0,
+    "diff": 0.0
+   },
+   "net_income": {
+    "yahoo": 61700000.0,
+    "official": 61700000.0,
+    "diff": 0.0
+   },
+   "revenue": {
+    "yahoo": 4352500000.0,
+    "official": 4352500000.0,
+    "diff": 0.0
+   }
+  },
+  "status": "confrontato",
   "official_period_end": "2026-06-30"
  },
- "info_at": "2026-10-10T15:01:12+00:00",
+ "info_at": "2026-12-03T02:06:24+00:00",
  "years": [
   {
    "fy_end": "2022-06-30",
    "revenue": 3143900000.0,
    "cogs": 2879900000.0,
    "gross_profit": 264000000.0,
-   "operating_income": 18500000.0,
    "ebitda_reported": 108700000.0,
    "da": 66900000.0,
    "interest_expense": 25900000.0,
    "pretax_income": 15900000.0,
    "tax": 3200000.0,
    "net_income": 12700000.0,
-   "sga": 245500000.0,
    "nii": -26700000.0,
-   "noninterest_expense": 245500000.0,
    "cfo": 74000000.0,
    "capex": 16900000.0,
    "total_assets": 2238800000.0,
@@ -119,11 +144,7 @@
    "intangibles": 132400000.0,
    "goodwill_and_intangibles": 669100000.0,
    "retained_earnings": -494900000.0,
-   "total_debt": 464600000.0,
-   "shares_out": 446241682.0,
-   "unusual_items": 7400000.0,
-   "normalized_ebitda": 101300000.0,
-   "normalized_income": 6868800.0
+   "total_debt": 464600000.0
   },
   {
    "fy_end": "2023-06-30",
@@ -140,7 +161,6 @@
    "sga": 240000000.0,
    "nii": -30900000.0,
    "noninterest_expense": 240000000.0,
-   "shares_diluted": 441500000.0,
    "cfo": 183500000.0,
    "capex": 8400000.0,
    "total_assets": 3317700000.0,
@@ -178,7 +198,6 @@
    "sga": 240000000.0,
    "nii": -34400000.0,
    "noninterest_expense": 240000000.0,
-   "shares_diluted": 451700000.0,
    "cfo": 230100000.0,
    "capex": 18500000.0,
    "total_assets": 3463700000.0,
@@ -200,6 +219,42 @@
    "unusual_items": 0.0,
    "normalized_ebitda": 190200000.0,
    "normalized_income": 51000000.0
+  },
+  {
+   "fy_end": "2026-06-30",
+   "revenue": 4352500000.0,
+   "cogs": 3972000000.0,
+   "gross_profit": 380500000.0,
+   "operating_income": 113200000.0,
+   "ebitda_reported": 208000000.0,
+   "da": 85300000.0,
+   "interest_expense": 38900000.0,
+   "pretax_income": 83800000.0,
+   "tax": 22000000.0,
+   "net_income": 61700000.0,
+   "sga": 248300000.0,
+   "nii": -34900000.0,
+   "noninterest_expense": 267300000.0,
+   "cfo": 229400000.0,
+   "capex": 14600000.0,
+   "total_assets": 3934100000.0,
+   "current_assets": 2652900000.0,
+   "current_liabilities": 2963400000.0,
+   "total_liabilities": 3422700000.0,
+   "cash": 1899600000.0,
+   "equity": 511400000.0,
+   "receivables": 130500000.0,
+   "inventory": 64600000.0,
+   "ppe_net": 130700000.0,
+   "goodwill": 543500000.0,
+   "intangibles": 39600000.0,
+   "goodwill_and_intangibles": 583100000.0,
+   "retained_earnings": 152700000.0,
+   "total_debt": 1845200000.0,
+   "shares_out": 428856647.0,
+   "unusual_items": -1200000.0,
+   "normalized_ebitda": 209200000.0,
+   "normalized_income": 62596400.0
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "ticker": "CVSG.L",
- "fetched_at": "2026-10-10T14:41:32+00:00",
+ "fetched_at": "2026-12-03T02:05:28+00:00",
  "region": "Europa",
  "statement_currency": "GBP",
  "info": {
@@ -11,26 +11,26 @@
   "country": "United Kingdom",
   "currency": "GBp",
   "financialCurrency": "GBP",
-  "marketCap": 790283776,
-  "sharesOutstanding": 67372873,
-  "floatShares": 67730478,
-  "heldPercentInsiders": 0.00737,
-  "heldPercentInstitutions": 0.79219,
+  "marketCap": 940540480,
+  "sharesOutstanding": 66375470,
+  "floatShares": 68078552,
+  "heldPercentInsiders": 0.00748,
+  "heldPercentInstitutions": 0.8621,
   "shortPercentOfFloat": null,
-  "averageVolume": 311346,
+  "averageVolume": 374189,
   "quoteType": "EQUITY",
   "exchange": "LSE",
   "fullTimeEmployees": 9000,
   "website": "https://www.cvsukltd.co.uk",
   "longBusinessSummary": "CVS Group plc, together with its subsidiaries, engages in veterinary practices, online pharmacy, veterinary diagnostic, and retail businesses in the United Kingdom and Australia. It operates through the Veterinary Practices, Laboratories, and Online Retail Business segments. The company is involved in animal veterinary practices and complementary veterinary diagnostic businesses. It also operates Animed Direct, an online retail business that sells prescription and non-prescription medicines, health supplements, pet foods, and pet accessories; pet clubs; and laboratories, as well as an online dispensary. In addition, the company provides veterinary instrumentation supply and property development services. CVS Group plc was founded in 1999 and is based in Diss, the United Kingdom.",
-  "targetMeanPrice": 1639.545,
-  "targetLowPrice": 1400.0,
+  "targetMeanPrice": 1599.333,
+  "targetLowPrice": 1250.0,
   "targetHighPrice": 2000.0,
-  "numberOfAnalystOpinions": 11,
+  "numberOfAnalystOpinions": 12,
   "recommendationKey": "buy",
-  "recommendationMean": 1.54545,
-  "forwardPE": 11.371128,
-  "forwardEps": 1.03156,
+  "recommendationMean": 1.83333,
+  "forwardPE": 13.650332,
+  "forwardEps": 1.03807,
   "trailingEps": 0.24,
   "earningsGrowth": null,
   "revenueGrowth": null
@@ -70,7 +70,6 @@
   "sga": "yahoo",
   "nii": "yahoo",
   "noninterest_expense": "yahoo",
-  "shares_diluted": "yahoo",
   "cfo": "yahoo",
   "capex": "yahoo",
   "total_assets": "yahoo",
@@ -93,11 +92,33 @@
  },
  "crosscheck": {
   "source": "ESEF GB",
-  "status": "non verificabile",
-  "items": {},
+  "fy_end": "2026-06-30",
+  "items": {
+   "total_assets": {
+    "yahoo": 767800000.0,
+    "official": 7678000000.0,
+    "diff": 0.9
+   },
+   "equity": {
+    "yahoo": 290100000.0,
+    "official": 2901000000.0,
+    "diff": 0.9
+   },
+   "net_income": {
+    "yahoo": 17800000.0,
+    "official": 173000000.0,
+    "diff": 0.89711
+   },
+   "revenue": {
+    "yahoo": 712800000.0,
+    "official": 7128000000.0,
+    "diff": 0.9
+   }
+  },
+  "status": "confrontato",
   "official_period_end": "2026-06-30"
  },
- "info_at": "2026-10-10T14:41:32+00:00",
+ "info_at": "2026-12-03T02:05:28+00:00",
  "years": [
   {
    "fy_end": "2022-06-30",
@@ -114,7 +135,6 @@
    "sga": 196300000.0,
    "nii": -6800000.0,
    "noninterest_expense": 196300000.0,
-   "shares_diluted": 71552539.0,
    "cfo": 75500000.0,
    "capex": 24500000.0,
    "total_assets": 518200000.0,
@@ -150,7 +170,6 @@
    "sga": 189700000.0,
    "nii": -7700000.0,
    "noninterest_expense": 189700000.0,
-   "shares_diluted": 71652421.0,
    "cfo": 84500000.0,
    "capex": 45700000.0,
    "total_assets": 572300000.0,
@@ -186,7 +205,6 @@
    "sga": 220900000.0,
    "nii": -12600000.0,
    "noninterest_expense": 220900000.0,
-   "shares_diluted": 71656715.0,
    "cfo": 67800000.0,
    "capex": 43100000.0,
    "total_assets": 690000000.0,
@@ -206,6 +224,41 @@
    "shares_out": 71731969.0,
    "normalized_ebitda": 105400000.0,
    "normalized_income": 24700000.0
+  },
+  {
+   "fy_end": "2026-06-30",
+   "revenue": 712800000.0,
+   "cogs": 397200000.0,
+   "gross_profit": 315600000.0,
+   "operating_income": 47600000.0,
+   "ebitda_reported": 112600000.0,
+   "da": 64700000.0,
+   "interest_expense": 15900000.0,
+   "pretax_income": 32000000.0,
+   "tax": 14200000.0,
+   "net_income": 17800000.0,
+   "sga": 268000000.0,
+   "nii": -15600000.0,
+   "noninterest_expense": 268000000.0,
+   "cfo": 71300000.0,
+   "capex": 36400000.0,
+   "total_assets": 767800000.0,
+   "current_assets": 148300000.0,
+   "current_liabilities": 126100000.0,
+   "total_liabilities": 472200000.0,
+   "cash": 18400000.0,
+   "equity": 290100000.0,
+   "receivables": 34100000.0,
+   "inventory": 29700000.0,
+   "ppe_net": 234300000.0,
+   "goodwill": 266800000.0,
+   "intangibles": 118200000.0,
+   "goodwill_and_intangibles": 385000000.0,
+   "retained_earnings": 239900000.0,
+   "total_debt": 320300000.0,
+   "shares_out": 69199585.0,
+   "normalized_ebitda": 112600000.0,
+   "normalized_income": 17800000.0
   }
  ]
 }
