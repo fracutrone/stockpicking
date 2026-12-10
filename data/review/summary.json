@@ -1,0 +1,403 @@
+{
+ "date": "2026-12-10",
+ "score_vs_rendimenti": [
+  {
+   "fotografia": "2026-10",
+   "dal": "2026-10-10",
+   "al": "2026-12-07",
+   "giorni": 58,
+   "spearman_score_rendimento": 0.08765593020967921,
+   "n": 824,
+   "rend_Q5 (peggiori)": -0.002718201194852333,
+   "rend_Q4": 0.016496322583617235,
+   "rend_Q3": 0.02431636194963764,
+   "rend_Q2": 0.03111578027794217,
+   "rend_Q1 (migliori)": 0.04000779039997167
+  },
+  {
+   "fotografia": "2026-11",
+   "dal": "2026-11-02",
+   "al": "2026-12-07",
+   "giorni": 35,
+   "spearman_score_rendimento": 0.036606290374609794,
+   "n": 826,
+   "rend_Q5 (peggiori)": -0.008517746503871748,
+   "rend_Q4": -0.002927969215654505,
+   "rend_Q3": -0.00907356069335593,
+   "rend_Q2": -0.0001777279571808062,
+   "rend_Q1 (migliori)": -0.003843275922204766
+  },
+  {
+   "fotografia": "2026-12",
+   "dal": "2026-12-01",
+   "al": "2026-12-07",
+   "giorni": 6,
+   "spearman_score_rendimento": 0.10414545807890623,
+   "n": 829,
+   "rend_Q5 (peggiori)": -0.00668317301744214,
+   "rend_Q4": -0.0072872690914767835,
+   "rend_Q3": -0.0006496223569061436,
+   "rend_Q2": -0.002338704280756454,
+   "rend_Q1 (migliori)": 0.0010369192997961667
+  }
+ ],
+ "aree_vs_rendimenti": {
+  "dal": "2026-10-10",
+  "righe": [
+   {
+    "area": "nucleo",
+    "peso": 30,
+    "spearman": -0.011209749698849027,
+    "n": 824,
+    "nota": ""
+   },
+   {
+    "area": "valutazione",
+    "peso": 20,
+    "spearman": -0.09225405107237165,
+    "n": 824,
+    "nota": "dipende dal prezzo di oggi: indicativo (look-ahead)"
+   },
+   {
+    "area": "moat",
+    "peso": 20,
+    "spearman": 0.027968401866309143,
+    "n": 824,
+    "nota": ""
+   },
+   {
+    "area": "macro",
+    "peso": 15,
+    "spearman": 0.08191719795580299,
+    "n": 824,
+    "nota": ""
+   },
+   {
+    "area": "protezione",
+    "peso": 10,
+    "spearman": 0.00652226348093598,
+    "n": 824,
+    "nota": ""
+   },
+   {
+    "area": "tecnica",
+    "peso": 5,
+    "spearman": -0.6927925484079306,
+    "n": 824,
+    "nota": "dipende dal prezzo di oggi: indicativo (look-ahead)"
+   }
+  ]
+ },
+ "red_flag": {
+  "usuale_totale": 1332,
+  "usuale_esclusi": 691,
+  "per_flag": {
+   "altman": {
+    "titoli_con_flag": 201,
+    "esclusi_solo_da_questa": 45
+   },
+   "beneish": {
+    "titoli_con_flag": 46,
+    "esclusi_solo_da_questa": 18
+   },
+   "copertura": {
+    "titoli_con_flag": 147,
+    "esclusi_solo_da_questa": 11
+   },
+   "debt_equity": {
+    "titoli_con_flag": 146,
+    "esclusi_solo_da_questa": 50
+   },
+   "liquidita": {
+    "titoli_con_flag": 40,
+    "esclusi_solo_da_questa": 19
+   },
+   "margine_lordo": {
+    "titoli_con_flag": 114,
+    "esclusi_solo_da_questa": 53
+   },
+   "pfn_ebitda": {
+    "titoli_con_flag": 173,
+    "esclusi_solo_da_questa": 19
+   },
+   "roic": {
+    "titoli_con_flag": 388,
+    "esclusi_solo_da_questa": 148
+   }
+  }
+ },
+ "solide_escluse": {
+  "soglia_punteggio_top100": 64.3,
+  "n": 8
+ },
+ "varianti": {
+  "roic": {
+   "falliscono_oggi": 388,
+   "falliscono_senza_avviamento": 224,
+   "recuperati": 164,
+   "recuperati_e_rientrano_in_classifica": 86,
+   "nuovi_esclusi_con_variante": 0,
+   "nota": "ROIC senza avviamento non calcolabile (capitale tangibile <= 0) per 139 titoli: in quel caso la variante non li esclude"
+  },
+  "beneish": {
+   "falliscono_oggi": 46,
+   "falliscono_senza_crescita": 30,
+   "falliscono_solo_con_accruals_positivi": 24,
+   "recuperati_senza_crescita_e_rientrano": 7,
+   "recuperati_accruals_e_rientrano": 6
+  }
+ },
+ "esempi_recuperati_roic": [
+  {
+   "ticker": "GMED",
+   "name": "Globus Medical, Inc.",
+   "industry": "Medical Devices",
+   "roic_avg": 0.07189739744033423,
+   "roic_ex_gw_avg": 0.11792440043710886,
+   "score": 74.4
+  },
+  {
+   "ticker": "BSX",
+   "name": "Boston Scientific Corporation",
+   "industry": "Medical Devices",
+   "roic_avg": 0.0645438047660632,
+   "roic_ex_gw_avg": 0.27223981994422397,
+   "score": 64.3
+  },
+  {
+   "ticker": "HQY",
+   "name": "HealthEquity, Inc.",
+   "industry": "Health Information Services",
+   "roic_avg": 0.03383099212417327,
+   "roic_ex_gw_avg": 255.22538254085728,
+   "score": 59.5
+  },
+  {
+   "ticker": "CRM",
+   "name": "Salesforce, Inc.",
+   "industry": "Software - Application",
+   "roic_avg": 0.05707180595844484,
+   "roic_ex_gw_avg": 1.2717693431443235,
+   "score": 59.3
+  },
+  {
+   "ticker": "TGS.OL",
+   "name": "TGS ASA",
+   "industry": "Oil & Gas Equipment & Services",
+   "roic_avg": 0.0524521499488538,
+   "roic_ex_gw_avg": 20.749851420297464,
+   "score": 58.0
+  },
+  {
+   "ticker": "STE",
+   "name": "STERIS plc",
+   "industry": "Medical Devices",
+   "roic_avg": 0.07135110944956968,
+   "roic_ex_gw_avg": 0.2329724681485839,
+   "score": 57.0
+  },
+  {
+   "ticker": "AD.AS",
+   "name": "Koninklijke Ahold Delhaize N.V.",
+   "industry": "Grocery Stores",
+   "roic_avg": 0.07305301835604448,
+   "roic_ex_gw_avg": 0.1335936160782683,
+   "score": 55.6
+  },
+  {
+   "ticker": "ADI",
+   "name": "Analog Devices, Inc.",
+   "industry": "Semiconductors",
+   "roic_avg": 0.07708026041304508,
+   "roic_ex_gw_avg": 0.9694172507369154,
+   "score": 54.6
+  },
+  {
+   "ticker": "DOCU",
+   "name": "DocuSign, Inc.",
+   "industry": "Software - Application",
+   "roic_avg": 0.0631208954717299,
+   "roic_ex_gw_avg": 0.14642992056554488,
+   "score": 54.3
+  },
+  {
+   "ticker": "ZBH",
+   "name": "Zimmer Biomet Holdings, Inc.",
+   "industry": "Medical Devices",
+   "roic_avg": 0.05299511573236938,
+   "roic_ex_gw_avg": 0.21578668874991586,
+   "score": 53.8
+  },
+  {
+   "ticker": "MDT",
+   "name": "Medtronic plc",
+   "industry": "Medical Devices",
+   "roic_avg": 0.06405538120146867,
+   "roic_ex_gw_avg": 0.2670700232249476,
+   "score": 53.8
+  },
+  {
+   "ticker": "EL.PA",
+   "name": "EssilorLuxottica Société anonyme",
+   "industry": "Medical Instruments & Supplies",
+   "roic_avg": 0.051546288968506986,
+   "roic_ex_gw_avg": 0.3779998491224278,
+   "score": 53.7
+  },
+  {
+   "ticker": "HLN.L",
+   "name": "Haleon plc",
+   "industry": "Drug Manufacturers - Specialty & Generic",
+   "roic_avg": 0.06317107724059934,
+   "roic_ex_gw_avg": null,
+   "score": 53.6
+  },
+  {
+   "ticker": "LHX",
+   "name": "L3Harris Technologies, Inc.",
+   "industry": "Aerospace & Defense",
+   "roic_avg": 0.05113589318866355,
+   "roic_ex_gw_avg": 0.8990854020036189,
+   "score": 53.1
+  },
+  {
+   "ticker": "AMBU-B.CO",
+   "name": "Ambu A/S",
+   "industry": "Medical Devices",
+   "roic_avg": 0.0633640337301563,
+   "roic_ex_gw_avg": 0.1559961435458906,
+   "score": 52.8
+  }
+ ],
+ "esempi_recuperati_beneish": [
+  {
+   "ticker": "DUOL",
+   "name": "Duolingo, Inc.",
+   "industry": "Software - Application",
+   "beneish_m": -1.7110240723261243,
+   "beneish_no_growth": -2.0563231269019133,
+   "revenue_cagr": 0.42622018562456243,
+   "score": 72.9
+  },
+  {
+   "ticker": "IESC",
+   "name": "IES Holdings, Inc.",
+   "industry": "Engineering & Construction",
+   "beneish_m": -1.6855119535087772,
+   "beneish_no_growth": -1.9782481515091734,
+   "revenue_cagr": 0.19898528693687112,
+   "score": 66.4
+  },
+  {
+   "ticker": "LRCX",
+   "name": "Lam Research Corporation",
+   "industry": "Semiconductor Equipment & Materials",
+   "beneish_m": -1.657239460887537,
+   "beneish_no_growth": -1.8893455163972301,
+   "revenue_cagr": 0.07763630759811702,
+   "score": 63.4
+  },
+  {
+   "ticker": "SNDK",
+   "name": "Sandisk Corporation",
+   "industry": "Computer Hardware",
+   "beneish_m": -0.7113534325633617,
+   "beneish_no_growth": -2.274991229980085,
+   "revenue_cagr": 0.49285190975588256,
+   "score": 61.2
+  },
+  {
+   "ticker": "APN.L",
+   "name": "Applied Nutrition Plc",
+   "industry": "Packaged Foods",
+   "beneish_m": -1.6982886275898363,
+   "beneish_no_growth": -1.9145624094923885,
+   "revenue_cagr": 0.45141422969599754,
+   "score": 60.3
+  },
+  {
+   "ticker": "ORNBV.HE",
+   "name": "Orion Oyj",
+   "industry": "Drug Manufacturers - General",
+   "beneish_m": -1.7675200311765058,
+   "beneish_no_growth": -1.9682547303466302,
+   "revenue_cagr": 0.12117075846000214,
+   "score": 53.5
+  },
+  {
+   "ticker": "BWXT",
+   "name": "BWX Technologies, Inc.",
+   "industry": "Aerospace & Defense",
+   "beneish_m": -1.6541607623307564,
+   "beneish_no_growth": -1.817397527094295,
+   "revenue_cagr": 0.10774967710597094,
+   "score": 50.4
+  }
+ ],
+ "esempi_solide_escluse": [
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corporation",
+   "industry": "Semiconductors",
+   "score_all": 73.1,
+   "posizione_ombra": 12,
+   "motivi": "Beneish M-Score -1.16 > -1.78"
+  },
+  {
+   "ticker": "FICO",
+   "name": "Fair Isaac Corporation",
+   "industry": "Software - Application",
+   "score_all": 71.9,
+   "posizione_ombra": 18,
+   "motivi": "PFN/EBITDA 3.7x > 3.5x"
+  },
+  {
+   "ticker": "FN",
+   "name": "Fabrinet",
+   "industry": "Electronic Components",
+   "score_all": 65.5,
+   "posizione_ombra": 83,
+   "motivi": "Beneish M-Score -0.52 > -1.78 | Margine lordo 12.0% < 15%"
+  },
+  {
+   "ticker": "ZTS",
+   "name": "Zoetis Inc.",
+   "industry": "Drug Manufacturers - Specialty & Generic",
+   "score_all": 64.9,
+   "posizione_ombra": 86,
+   "motivi": "Debt/Equity 2.71 > 2.0"
+  },
+  {
+   "ticker": "NTNX",
+   "name": "Nutanix, Inc.",
+   "industry": "Software - Infrastructure",
+   "score_all": 64.9,
+   "posizione_ombra": 86,
+   "motivi": "Beneish M-Score -1.45 > -1.78 | Debt/Equity 2.16 > 2.0"
+  },
+  {
+   "ticker": "AEP",
+   "name": "American Electric Power Company, Inc.",
+   "industry": "Utilities - Regulated Electric",
+   "score_all": 64.6,
+   "posizione_ombra": 90,
+   "motivi": "PFN/EBITDA 5.2x > 3.5x | ROIC medio 5.7% < 8%"
+  },
+  {
+   "ticker": "EXPE",
+   "name": "Expedia Group, Inc.",
+   "industry": "Travel Services",
+   "score_all": 64.3,
+   "posizione_ombra": 96,
+   "motivi": "Debt/Equity 4.80 > 2.0 | Altman Z 1.54 in zona di distress (< 1.81)"
+  },
+  {
+   "ticker": "BSX",
+   "name": "Boston Scientific Corporation",
+   "industry": "Medical Devices",
+   "score_all": 64.3,
+   "posizione_ombra": 96,
+   "motivi": "ROIC medio 6.5% < 8%"
+  }
+ ]
+}
