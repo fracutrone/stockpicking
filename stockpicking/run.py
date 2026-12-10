@@ -29,6 +29,10 @@ def main() -> None:
         from .esef_probe import run as probe
         probe()
         return
+    if "review" in steps:
+        from .review import run as review
+        review()
+        return
     if "diag" in steps:
         from .diag import run as diag
         diag()

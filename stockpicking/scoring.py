@@ -151,7 +151,7 @@ def _pct(series: pd.Series, direction: str) -> pd.Series:
 
 # ------------------------------------------------------------------ punteggio
 
-def score_all() -> None:
+def score_all():
     cfg = load_config()
     gen = cfg["general"]
     weights = cfg["area_weights"]
@@ -313,6 +313,7 @@ def score_all() -> None:
         update_performance()
     except Exception as e:  # lo storico non deve mai bloccare la classifica
         log.warning("Storico del modello non aggiornato: %s", e)
+    return df, results, details
 
 
 # ------------------------------------------------------------------ esportazione
