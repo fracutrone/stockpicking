@@ -1,84 +1,83 @@
-2026-12-22 03:28:54,356 INFO yfinance: Failed to create TzCache, reason: Error creating TzCache folder: '/home/runner/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/runner/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
-2026-12-22 03:29:01,034 INFO stockpicking: Prezzi 1d: 100/1664
-2026-12-22 03:29:10,106 INFO stockpicking: Prezzi 1d: 200/1664
-2026-12-22 03:29:18,698 INFO stockpicking: Prezzi 1d: 300/1664
-2026-12-22 03:29:27,222 INFO stockpicking: Prezzi 1d: 400/1664
-2026-12-22 03:29:35,822 INFO stockpicking: Prezzi 1d: 500/1664
-2026-12-22 03:29:43,920 INFO stockpicking: Prezzi 1d: 600/1664
-2026-12-22 03:29:51,958 INFO stockpicking: Prezzi 1d: 700/1664
-2026-12-22 03:30:00,042 INFO stockpicking: Prezzi 1d: 800/1664
-2026-12-22 03:30:06,594 INFO stockpicking: Prezzi 1d: 900/1664
-2026-12-22 03:30:10,698 ERROR yfinance: $AIR-PA.DE: No data found, symbol may be delisted
-2026-12-22 03:30:12,622 ERROR yfinance: $ECV.DE: No data found, symbol may be delisted
-2026-12-22 03:30:13,695 ERROR yfinance: 
+2026-12-23 02:51:13,052 INFO stockpicking: Prezzi 1d: 100/1664
+2026-12-23 02:51:22,036 INFO stockpicking: Prezzi 1d: 200/1664
+2026-12-23 02:51:31,158 INFO stockpicking: Prezzi 1d: 300/1664
+2026-12-23 02:51:39,925 INFO stockpicking: Prezzi 1d: 400/1664
+2026-12-23 02:51:48,547 INFO stockpicking: Prezzi 1d: 500/1664
+2026-12-23 02:51:56,755 INFO stockpicking: Prezzi 1d: 600/1664
+2026-12-23 02:52:05,623 INFO stockpicking: Prezzi 1d: 700/1664
+2026-12-23 02:52:12,538 INFO stockpicking: Prezzi 1d: 800/1664
+2026-12-23 02:52:19,611 INFO stockpicking: Prezzi 1d: 900/1664
+2026-12-23 02:52:23,231 ERROR yfinance: $AIR-PA.DE: No data found, symbol may be delisted
+2026-12-23 02:52:26,727 ERROR yfinance: $ECV.DE: No data found, symbol may be delisted
+2026-12-23 02:52:26,784 ERROR yfinance: 
 2 Failed downloads:
-2026-12-22 03:30:13,695 ERROR yfinance: ['AIR-PA.DE', 'ECV.DE']: No data found, symbol may be delisted
-2026-12-22 03:30:13,730 INFO stockpicking: Prezzi 1d: 1000/1664
-2026-12-22 03:30:19,124 ERROR yfinance: $MT-AS.PA: No data found, symbol may be delisted
-2026-12-22 03:30:21,027 ERROR yfinance: 
+2026-12-23 02:52:26,784 ERROR yfinance: ['AIR-PA.DE', 'ECV.DE']: No data found, symbol may be delisted
+2026-12-23 02:52:26,864 INFO stockpicking: Prezzi 1d: 1000/1664
+2026-12-23 02:52:31,512 ERROR yfinance: $MT-AS.PA: No data found, symbol may be delisted
+2026-12-23 02:52:34,065 ERROR yfinance: 
 1 Failed download:
-2026-12-22 03:30:21,028 ERROR yfinance: ['MT-AS.PA']: No data found, symbol may be delisted
-2026-12-22 03:30:21,055 INFO stockpicking: Prezzi 1d: 1100/1664
-2026-12-22 03:30:27,832 INFO stockpicking: Prezzi 1d: 1200/1664
-2026-12-22 03:30:35,067 INFO stockpicking: Prezzi 1d: 1300/1664
-2026-12-22 03:30:42,258 INFO stockpicking: Prezzi 1d: 1400/1664
-2026-12-22 03:30:48,945 INFO stockpicking: Prezzi 1d: 1500/1664
-2026-12-22 03:30:51,577 ERROR yfinance: $GOGL.OL: No data found, symbol may be delisted
-2026-12-22 03:30:54,763 ERROR yfinance: $KOJAMO.HE: No data found, symbol may be delisted
-2026-12-22 03:30:55,883 ERROR yfinance: $NDA.CO: No data found, symbol may be delisted
-2026-12-22 03:30:56,424 ERROR yfinance: 
+2026-12-23 02:52:34,065 ERROR yfinance: ['MT-AS.PA']: No data found, symbol may be delisted
+2026-12-23 02:52:34,127 INFO stockpicking: Prezzi 1d: 1100/1664
+2026-12-23 02:52:41,634 INFO stockpicking: Prezzi 1d: 1200/1664
+2026-12-23 02:52:49,166 INFO stockpicking: Prezzi 1d: 1300/1664
+2026-12-23 02:52:56,355 INFO stockpicking: Prezzi 1d: 1400/1664
+2026-12-23 02:53:03,370 INFO stockpicking: Prezzi 1d: 1500/1664
+2026-12-23 02:53:07,514 ERROR yfinance: $NDA.CO: No data found, symbol may be delisted
+2026-12-23 02:53:08,487 ERROR yfinance: $KOJAMO.HE: No data found, symbol may be delisted
+2026-12-23 02:53:11,069 ERROR yfinance: $GOGL.OL: No data found, symbol may be delisted
+2026-12-23 02:53:11,183 ERROR yfinance: 
 3 Failed downloads:
-2026-12-22 03:30:56,424 ERROR yfinance: ['GOGL.OL', 'KOJAMO.HE', 'NDA.CO']: No data found, symbol may be delisted
-2026-12-22 03:30:56,459 INFO stockpicking: Prezzi 1d: 1600/1664
-2026-12-22 03:30:59,306 ERROR yfinance: $RY4C.IR: No data found, symbol may be delisted
-2026-12-22 03:30:59,831 ERROR yfinance: $SONC.LS: No data found, symbol may be delisted
-2026-12-22 03:31:01,082 ERROR yfinance: $APAM.BR: No data found, symbol may be delisted
-2026-12-22 03:31:02,019 ERROR yfinance: 
+2026-12-23 02:53:11,183 ERROR yfinance: ['NDA.CO', 'KOJAMO.HE', 'GOGL.OL']: No data found, symbol may be delisted
+2026-12-23 02:53:11,262 INFO stockpicking: Prezzi 1d: 1600/1664
+2026-12-23 02:53:14,350 ERROR yfinance: $APAM.BR: No data found, symbol may be delisted
+2026-12-23 02:53:15,437 ERROR yfinance: $SONC.LS: No data found, symbol may be delisted
+2026-12-23 02:53:15,936 ERROR yfinance: $RY4C.IR: No data found, symbol may be delisted
+2026-12-23 02:53:16,974 ERROR yfinance: 
 3 Failed downloads:
-2026-12-22 03:31:02,019 ERROR yfinance: ['RY4C.IR', 'SONC.LS', 'APAM.BR']: No data found, symbol may be delisted
-2026-12-22 03:31:02,043 INFO stockpicking: Prezzi 1d: 1664/1664
-2026-12-22 03:31:11,207 INFO stockpicking: Prezzi 1wk: 100/1664
-2026-12-22 03:31:20,216 INFO stockpicking: Prezzi 1wk: 200/1664
-2026-12-22 03:31:29,221 INFO stockpicking: Prezzi 1wk: 300/1664
-2026-12-22 03:31:38,389 INFO stockpicking: Prezzi 1wk: 400/1664
-2026-12-22 03:31:47,274 INFO stockpicking: Prezzi 1wk: 500/1664
-2026-12-22 03:31:55,971 INFO stockpicking: Prezzi 1wk: 600/1664
-2026-12-22 03:32:04,459 INFO stockpicking: Prezzi 1wk: 700/1664
-2026-12-22 03:32:11,343 INFO stockpicking: Prezzi 1wk: 800/1664
-2026-12-22 03:32:17,834 INFO stockpicking: Prezzi 1wk: 900/1664
-2026-12-22 03:32:22,013 ERROR yfinance: $AIR-PA.DE: No data found, symbol may be delisted
-2026-12-22 03:32:24,062 ERROR yfinance: $ECV.DE: No data found, symbol may be delisted
-2026-12-22 03:32:25,252 ERROR yfinance: 
+2026-12-23 02:53:16,974 ERROR yfinance: ['APAM.BR', 'SONC.LS', 'RY4C.IR']: No data found, symbol may be delisted
+2026-12-23 02:53:17,026 INFO stockpicking: Prezzi 1d: 1664/1664
+2026-12-23 02:53:22,369 INFO stockpicking: Prezzi 1wk: 100/1664
+2026-12-23 02:53:27,656 INFO stockpicking: Prezzi 1wk: 200/1664
+2026-12-23 02:53:33,070 INFO stockpicking: Prezzi 1wk: 300/1664
+2026-12-23 02:53:38,468 INFO stockpicking: Prezzi 1wk: 400/1664
+2026-12-23 02:53:43,711 INFO stockpicking: Prezzi 1wk: 500/1664
+2026-12-23 02:53:48,769 INFO stockpicking: Prezzi 1wk: 600/1664
+2026-12-23 02:53:53,922 INFO stockpicking: Prezzi 1wk: 700/1664
+2026-12-23 02:53:59,020 INFO stockpicking: Prezzi 1wk: 800/1664
+2026-12-23 02:54:04,153 INFO stockpicking: Prezzi 1wk: 900/1664
+2026-12-23 02:54:07,270 ERROR yfinance: $AIR-PA.DE: No data found, symbol may be delisted
+2026-12-23 02:54:09,470 ERROR yfinance: $ECV.DE: No data found, symbol may be delisted
+2026-12-23 02:54:09,472 ERROR yfinance: 
 2 Failed downloads:
-2026-12-22 03:32:25,252 ERROR yfinance: ['AIR-PA.DE', 'ECV.DE']: No data found, symbol may be delisted
-2026-12-22 03:32:25,282 INFO stockpicking: Prezzi 1wk: 1000/1664
-2026-12-22 03:32:30,686 ERROR yfinance: $MT-AS.PA: No data found, symbol may be delisted
-2026-12-22 03:32:32,595 ERROR yfinance: 
+2026-12-23 02:54:09,472 ERROR yfinance: ['AIR-PA.DE', 'ECV.DE']: No data found, symbol may be delisted
+2026-12-23 02:54:09,527 INFO stockpicking: Prezzi 1wk: 1000/1664
+2026-12-23 02:54:13,425 ERROR yfinance: $MT-AS.PA: No data found, symbol may be delisted
+2026-12-23 02:54:14,893 ERROR yfinance: 
 1 Failed download:
-2026-12-22 03:32:32,595 ERROR yfinance: ['MT-AS.PA']: No data found, symbol may be delisted
-2026-12-22 03:32:32,621 INFO stockpicking: Prezzi 1wk: 1100/1664
-2026-12-22 03:32:39,875 INFO stockpicking: Prezzi 1wk: 1200/1664
-2026-12-22 03:32:46,906 INFO stockpicking: Prezzi 1wk: 1300/1664
-2026-12-22 03:32:54,228 INFO stockpicking: Prezzi 1wk: 1400/1664
-2026-12-22 03:33:01,170 INFO stockpicking: Prezzi 1wk: 1500/1664
-2026-12-22 03:33:03,806 ERROR yfinance: $GOGL.OL: No data found, symbol may be delisted
-2026-12-22 03:33:06,831 ERROR yfinance: $KOJAMO.HE: No data found, symbol may be delisted
-2026-12-22 03:33:08,013 ERROR yfinance: $NDA.CO: No data found, symbol may be delisted
-2026-12-22 03:33:08,410 ERROR yfinance: 
+2026-12-23 02:54:14,894 ERROR yfinance: ['MT-AS.PA']: No data found, symbol may be delisted
+2026-12-23 02:54:14,950 INFO stockpicking: Prezzi 1wk: 1100/1664
+2026-12-23 02:54:20,315 INFO stockpicking: Prezzi 1wk: 1200/1664
+2026-12-23 02:54:25,636 INFO stockpicking: Prezzi 1wk: 1300/1664
+2026-12-23 02:54:30,961 INFO stockpicking: Prezzi 1wk: 1400/1664
+2026-12-23 02:54:36,046 INFO stockpicking: Prezzi 1wk: 1500/1664
+2026-12-23 02:54:39,576 ERROR yfinance: $NDA.CO: No data found, symbol may be delisted
+2026-12-23 02:54:40,292 ERROR yfinance: $KOJAMO.HE: No data found, symbol may be delisted
+2026-12-23 02:54:41,686 ERROR yfinance: $GOGL.OL: No data found, symbol may be delisted
+2026-12-23 02:54:41,688 ERROR yfinance: 
 3 Failed downloads:
-2026-12-22 03:33:08,410 ERROR yfinance: ['GOGL.OL', 'KOJAMO.HE', 'NDA.CO']: No data found, symbol may be delisted
-2026-12-22 03:33:08,437 INFO stockpicking: Prezzi 1wk: 1600/1664
-2026-12-22 03:33:11,492 ERROR yfinance: $RY4C.IR: No data found, symbol may be delisted
-2026-12-22 03:33:12,314 ERROR yfinance: $SONC.LS: No data found, symbol may be delisted
-2026-12-22 03:33:14,125 ERROR yfinance: $APAM.BR: No data found, symbol may be delisted
-2026-12-22 03:33:15,325 ERROR yfinance: 
+2026-12-23 02:54:41,688 ERROR yfinance: ['NDA.CO', 'KOJAMO.HE', 'GOGL.OL']: No data found, symbol may be delisted
+2026-12-23 02:54:41,744 INFO stockpicking: Prezzi 1wk: 1600/1664
+2026-12-23 02:54:44,299 ERROR yfinance: $APAM.BR: No data found, symbol may be delisted
+2026-12-23 02:54:44,908 ERROR yfinance: $SONC.LS: No data found, symbol may be delisted
+2026-12-23 02:54:45,166 ERROR yfinance: $RY4C.IR: No data found, symbol may be delisted
+2026-12-23 02:54:45,813 ERROR yfinance: 
 3 Failed downloads:
-2026-12-22 03:33:15,325 ERROR yfinance: ['RY4C.IR', 'SONC.LS', 'APAM.BR']: No data found, symbol may be delisted
-2026-12-22 03:33:15,347 INFO stockpicking: Prezzi 1wk: 1664/1664
-2026-12-22 03:33:18,794 INFO stockpicking: Prezzi 1wk: 22/22
-2026-12-22 03:33:20,801 INFO stockpicking: Prezzi aggiornati: 1655 titoli con dati giornalieri
-2026-12-22 03:33:20,802 INFO stockpicking: Fatto: prices
-2026-12-22 03:33:25,844 INFO stockpicking: Portafoglio modello: 20 titoli ({'conviction': 10, 'protective': 6, 'cyclical': 4})
-2026-12-22 03:33:27,186 INFO stockpicking: Classifica esportata: {'classificato': 837, 'escluso': 719, 'fuori modello': 75, 'dati mancanti': 12, 'dati da verificare': 10, 'storico insufficiente': 1}
-2026-12-22 03:33:27,858 INFO stockpicking: Storico: aggiornato il rendimento di 3 fotografie
-2026-12-22 03:33:27,918 INFO stockpicking: Fatto: score
+2026-12-23 02:54:45,813 ERROR yfinance: ['APAM.BR', 'SONC.LS', 'RY4C.IR']: No data found, symbol may be delisted
+2026-12-23 02:54:45,864 INFO stockpicking: Prezzi 1wk: 1664/1664
+2026-12-23 02:54:49,003 INFO stockpicking: Prezzi 1wk: 22/22
+2026-12-23 02:54:51,014 INFO stockpicking: Prezzi aggiornati: 1655 titoli con dati giornalieri
+2026-12-23 02:54:51,015 INFO stockpicking: Fatto: prices
+2026-12-23 02:55:01,154 INFO stockpicking: Portafoglio modello: 20 titoli ({'conviction': 10, 'protective': 6, 'cyclical': 4})
+2026-12-23 02:55:03,467 INFO stockpicking: Classifica esportata: {'classificato': 839, 'escluso': 717, 'fuori modello': 75, 'dati mancanti': 12, 'dati da verificare': 10, 'storico insufficiente': 1}
+2026-12-23 02:55:04,984 INFO stockpicking: Storico: aggiornato il rendimento di 3 fotografie
+2026-12-23 02:55:05,044 INFO stockpicking: Fatto: score
